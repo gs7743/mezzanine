@@ -123,7 +123,7 @@
     "eslint-plugin-react-hooks": "^7.0.0",
     "eslint-plugin-storybook": "^9.1.20",
     "fs-extra": "^11.3.2",
-    "glob": "^11.0.3",
+    "glob": "^14.0.6",
     "globals": "^16.0.0",
     "husky": "^9.1.7",
     "jest": "^30.2.0",
